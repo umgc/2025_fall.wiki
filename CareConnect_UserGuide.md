@@ -291,8 +291,8 @@ The following sections describe each feature in operational detail. Screenshots 
 4. Integrated `Invoice Overview` cards display unpaid counts, linking directly to relevant invoice filters.
 
 **Video walkthrough:**  
-![Dashboard new features walkthrough](https://raw.githubusercontent.com/umgc/2025_fall/main/careconnect2025/docs/user-videos/TeamC_CDashboard_NewFeatures.mov)  
-[Download video](https://raw.githubusercontent.com/umgc/2025_fall/main/careconnect2025/docs/user-videos/TeamC_CDashboard_NewFeatures.mov)
+![Dashboard new features walkthrough](../user-videos/TeamC_CDashboard_NewFeatures.mov)  
+[Download video](../user-videos/TeamC_CDashboard_NewFeatures.mov)
 
 #### 4.4.3 Global Navigation & Quick Actions
 1. The universal hamburger menu exposes modules: Dashboard, EVV, Invoice Assistant, AI Notetaker, Files, Wearables, USPS Digest, Settings, and Help Center.
